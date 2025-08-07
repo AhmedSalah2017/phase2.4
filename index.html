@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auth System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="container">
+        <!-- Registration Form -->
+        <div class="form-container sign-up-container" id="register-container">
+            <form id="registration-form">
+                <h1>Create Account</h1>
+                <input type="text" id="reg-name" placeholder="Name" required />
+                <input type="email" id="reg-email" placeholder="Email" required />
+                <input type="password" id="reg-password" placeholder="Password" required />
+                <button type="submit">Sign Up</button>
+                <div class="error-message" id="reg-error"></div>
+            </form>
+        </div>
+
+        <!-- Login Form -->
+        <div class="form-container sign-in-container" id="login-container">
+            <form id="login-form">
+                <h1>Sign In</h1>
+                <input type="email" id="login-email" placeholder="Email" required />
+                <input type="password" id="login-password" placeholder="Password" required />
+                <button type="submit">Sign In</button>
+                <div class="error-message" id="login-error"></div>
+            </form>
+        </div>
+
+        <!-- Profile Page (hidden by default) -->
+        <div class="profile-container" id="profile-container">
+            <h1>Welcome, <span id="profile-name"></span></h1>
+            <p>Email: <span id="profile-email"></span></p>
+            <button id="logout-btn">Logout</button>
+            <div class="error-message" id="profile-error"></div>
+        </div>
+
+        <!-- Overlay for toggle between login/register -->
+        <div class="overlay-container">
+            <div class="overlay">
+                <div class="overlay-panel overlay-left">
+                    <h1>Welcome Back!</h1>
+                    <p>To keep connected please login with your personal info</p>
+                    <button class="ghost" id="signIn">Sign In</button>
+                </div>
+                <div class="overlay-panel overlay-right">
+                    <h1>Hello, Friend!</h1>
+                    <p>Enter your personal details and start journey with us</p>
+                    <button class="ghost" id="signUp">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
